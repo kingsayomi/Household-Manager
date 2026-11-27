@@ -1,0 +1,14 @@
+.env
+household.db
+data/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+storage.py
+hello.py
+shopping.py
+shopping2.py
+test_groq.py
+list_models.py
